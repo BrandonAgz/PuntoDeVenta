@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849998682165",
+    "project_id": "inventario-productos-62a37",
+    "storage_bucket": "inventario-productos-62a37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849998682165:android:108c3fde958f7e81f3f97c",
+        "android_client_info": {
+          "package_name": "com.example.product_inventory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsSuFYrN58WajPGj6mJKsrbHpCj7NFNPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
